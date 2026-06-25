@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Student Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h2>AI Student Hub</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#tasks">Tasks</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1>Welcome TamilMalar 👋</h1>
+    <p>AI & Deep Learning Enthusiast</p>
+  </section>
+
+  <section class="skills">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">AI Projects</div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Form</h2>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Enter Name">
+      <span id="nameError"></span>
+
+      <input type="email" id="email" placeholder="Enter Email">
+      <span id="emailError"></span>
+
+      <textarea id="message" placeholder="Enter Message"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <section id="tasks">
+    <h2>Learning Tracker</h2>
+
+    <div class="todo-container">
+      <input type="text" id="taskInput" placeholder="Add Learning Goal">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </section>
+
+  <footer>
+    <p>Created for ApexPlanet Internship Task 2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
